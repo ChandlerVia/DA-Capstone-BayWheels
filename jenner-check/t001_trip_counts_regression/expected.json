@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-06T14:44:12.006634Z",
+  "_captured_run_id": "r_da1a009baa8e480cad084ef8df9b9cdf",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.COMBINED has 84 observations and 7 variables.",
+    "NOTE: Table WORK.STARTAGG created, with 48 rows and 2 columns."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

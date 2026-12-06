@@ -1,0 +1,94 @@
+                                                   The Jenner System                14:44 Sunday, December 6, 2026     1
+
+            ride_    rideable_                                                        member_      started_
+     Obs     id      type                      started_at    start_station_name       casual        at_date    run
+
+      1     R0001    classic_bike      03AUG2021:15:15:00    Berry St at 4th St       casual     08/03/2021     .
+      2     R0002    classic_bike      03AUG2021:18:15:00    Market St at 10th St     casual     08/03/2021     .
+      3     R0003    classic_bike      10AUG2021:18:15:00    Powell St BART           member     08/10/2021     .
+      4     R0004    classic_bike      17AUG2021:20:15:00    Powell St BART           member     08/17/2021     .
+      5     R0005    classic_bike      17AUG2021:11:15:00    Howard St at Beale St    member     08/17/2021     .
+
+                                                   The Jenner System                14:44 Sunday, December 6, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.COMBINED          Observations          84
+                          Member Type          DATA                   Variables             7
+                          Engine               PARQUET                Indexes               0
+                          Created              12/06/2026 14:44:01    Deleted Observations  0
+                          Last Modified        12/06/2026 14:44:01    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                             Engine/Host Dependent Information
+
+Filename           /tmp/work/r_da1a009baa8e480cad084ef8df9b9cdf/work/e8c5f324-a9ac-4762-b9b5-07a6384afcfb/combined.parquet
+Release Created    1.5.135
+Host Created       LINUX
+Inode Number       14867367
+Access Permission  rw-r--r--
+File Size (bytes)  6015
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                          #    Variable              Type    Len    Format         Informat
+
+                          5    member_casual         Char      6
+                          2    rideable_type         Char     12
+                          1    ride_id               Char      8
+                          7    run                   Num       8
+                          3    started_at            Num       8    DATETIME20.    E8601DT19.
+                          6    started_at_date       Num       8    MMDDYY10.
+                          4    start_station_name    Char     24
+
+                                                   The Jenner System                14:44 Sunday, December 6, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                           member_casual    Frequency     Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           casual                 47       55.95            47        55.95
+                           member                 37       44.05            84       100.00
+
+                                                                         Cumulative    Cumulative
+                       start_station_name       Frequency     Percent     Frequency      Percent
+                       --------------------------------------------------------------------------
+                       Berry St at 4th St             29       34.52            29        34.52
+                       Howard St at Beale St          13       15.48            42        50.00
+                       Market St at 10th St           15       17.86            57        67.86
+                       Powell St BART                 27       32.14            84       100.00
+                                                   The Jenner System                14:44 Sunday, December 6, 2026     4
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                                 Dependent Variable: N                                                  
+
+                                         Number of Observations Read        48
+                                         Number of Observations Used        48
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   0.00334   0.00334      0.00    0.9459
+                           Error                  46  32.99666   0.71732                    
+                           Corrected Total        47  33.00000                              
+
+                               Root MSE             0.84695    R-Square            0.0001
+                               Dependent Mean       1.75000    Adj R-Sq           -0.0216
+                               Coeff Var           48.39696
+
+                                                  Parameter Estimates                            
+
+                       Variable               DF     Estimate  Standard Error   t Value  Pr > |t|
+                       ---------------  --------  -----------  --------------  --------  --------
+                       Intercept               1      3.55102        26.40881      0.13    0.8936
+                       started_at_date         1  -0.00007943         0.00116     -0.07    0.9459
+

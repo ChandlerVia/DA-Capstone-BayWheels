@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-06T14:44:12.007549Z",
+  "_captured_run_id": "r_87d8ae6a3aa9419ab60f716e41ddbed5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.BAYWHEELSSTATIONS has 24 observations and 4 variables.",
+    "NOTE: PROC ANOVA data=WORK.BAYWHEELSSTATIONS"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
