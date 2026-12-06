@@ -1,0 +1,155 @@
+                                       ANOVA Test for Frequency by Cluster group                                       1
+                                                                                    14:44 Sunday, December 6, 2026
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              cluster          3  1 2 3   
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                                Dependent Variable: freq
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    cluster                  2    2373537.0000    1186768.5000     279.69     <.0001
+                    Error                   21      89105.6250       4243.1250
+                    Corrected Total         23    2462642.6250
+
+                                  R-Square: 0.9638  Root MSE: 65.1393  Mean: 479.8750
+
+
+                                   Level of                ----------freq-----------
+                                   cluster               N         Mean      Std Dev
+
+                                   1                     8     903.8750     107.1307
+                                   2                     8     384.1250      30.8982
+                                   3                     8     151.6250      17.2539
+
+
+                                     Levene's Test for Homogeneity of freq Variance
+                                     ANOVA of Squared Deviations from Group Means
+
+                     Source               DF   Sum of Squares      Mean Square   F Value     Pr > F
+                     ------------------------------------------------------------------------------
+                     cluster               2   482091756.7500   241045878.3750      8.37     0.0021
+                     Error                21   605102836.8516    28814420.8025
+
+
+                                       ANOVA Test for Frequency by Cluster group                                       2
+                                                                                    14:44 Sunday, December 6, 2026
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  AvgDailyUse
+
+                                                        Moments
+
+                            N                          24    Sum Weights                 24
+                            Mean               3.42166667    Sum Observations         82.12
+                            Std Deviation      2.25261909    Variance            5.07429275
+                            Skewness            0.4117086    Kurtosis            -1.3482194
+                            Uncorrected SS        397.696    Corrected SS        116.708733
+                            Coeff Variation    65.8339724    Std Error Mean      0.45981395
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     3.421667     Std Deviation            2.25262
+                                 Median   2.915000     Variance                 5.07429
+                                 Mode           .      Range                    6.23000
+                                                       Interquartile Range      4.57000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.441416    Pr > |t|    <.0001
+                                    Sign           M        12    Pr >= |M|   <.0001
+                                    Signed Rank    S       150    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.868761    Pr < W       0.0050
+                              Kolmogorov-Smirnov    D     0.172417    Pr > D       0.0646
+                              Cramer-von Mises      W-Sq  0.175370    Pr > W-Sq    0.0100
+                              Anderson-Darling      A-Sq  1.124322    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max       7.090
+                                                99%            7.090
+                                                95%            7.080
+                                                90%            6.880
+                                                75% Q3         5.710
+                                                50% Median     2.915
+                                                25% Q1         1.140
+                                                10%            0.950
+                                                5%             0.900
+                                                1%             0.860
+                                                0% Min         0.860
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                             0.86        21      6.11         3
+                                             0.90        23      6.12         4
+                                             0.95        20      6.88         2
+                                             0.99        19      7.08         6
+                                             1.03        17      7.09         1
+
+                                       ANOVA Test for Frequency by Cluster group                                       3
+                                                                                    14:44 Sunday, December 6, 2026
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              cluster          3  1 2 3   
+
+                                         Number of Observations Read        24
+                                         Number of Observations Used        24
+
+                                            Dependent Variable: AvgDailyUse
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    cluster                  2        112.8188         56.4094     304.53     <.0001
+                    Error                   21          3.8900          0.1852
+                    Corrected Total         23        116.7087
+
+                                    R-Square: 0.9667  Root MSE: 0.4304  Mean: 3.4217
+
+
+                                   Level of                -------AvgDailyUse-------
+                                   cluster               N         Mean      Std Dev
+
+                                   1                     8       6.2763       0.6506
+                                   2                     8       2.9638       0.3423
+                                   3                     8       1.0250       0.1234
+
+
+                                 Levene's Test for Homogeneity of AvgDailyUse Variance
+                                 ANOVA of Squared Deviations from Group Means
+
+                     Source               DF   Sum of Squares      Mean Square   F Value     Pr > F
+                     ------------------------------------------------------------------------------
+                     cluster               2           0.5525           0.2762     10.71     0.0006
+                     Error                21           0.5416           0.0258
+
+

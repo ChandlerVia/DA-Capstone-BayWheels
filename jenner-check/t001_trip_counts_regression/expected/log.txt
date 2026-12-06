@@ -1,0 +1,291 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Stand-in for the monthly PROC IMPORT of 202108..202207-baywheels-tripdata.csv:
+5             same columns, a few inline rows per month. */
+6          data AUG2021;
+7            length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+8            informat started_at e8601dt19.;
+9            format started_at datetime20.;
+10           input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+11           datalines;
+19         ;
+20         run;
+NOTE: DATA WORK.AUG2021
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.AUG2021 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+21
+22         data SEP2021;
+23           length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+24           informat started_at e8601dt19.;
+25           format started_at datetime20.;
+26           input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+27           datalines;
+35         ;
+36         run;
+NOTE: DATA WORK.SEP2021
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.SEP2021 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+37
+38         data OCT2021;
+39           length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+40           informat started_at e8601dt19.;
+41           format started_at datetime20.;
+42           input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+43           datalines;
+51         ;
+52         run;
+NOTE: DATA WORK.OCT2021
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.OCT2021 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+53
+54         data NOV2021;
+55           length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+56           informat started_at e8601dt19.;
+57           format started_at datetime20.;
+58           input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+59           datalines;
+67         ;
+68         run;
+NOTE: DATA WORK.NOV2021
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.NOV2021 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+69
+70         data DEC2021;
+71           length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+72           informat started_at e8601dt19.;
+73           format started_at datetime20.;
+74           input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+75           datalines;
+83         ;
+84         run;
+NOTE: DATA WORK.DEC2021
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.DEC2021 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+85
+86         data JAN2022;
+87           length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+88           informat started_at e8601dt19.;
+89           format started_at datetime20.;
+90           input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+91           datalines;
+99         ;
+100        run;
+NOTE: DATA WORK.JAN2022
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.JAN2022 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+101
+102        data FEB2022;
+103          length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+104          informat started_at e8601dt19.;
+105          format started_at datetime20.;
+106          input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+107          datalines;
+115        ;
+116        run;
+NOTE: DATA WORK.FEB2022
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.FEB2022 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+117
+118        data MAR2022;
+119          length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+120          informat started_at e8601dt19.;
+121          format started_at datetime20.;
+122          input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+123          datalines;
+131        ;
+132        run;
+NOTE: DATA WORK.MAR2022
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.MAR2022 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+133
+134        data APR2022;
+135          length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+136          informat started_at e8601dt19.;
+137          format started_at datetime20.;
+138          input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+139          datalines;
+147        ;
+148        run;
+NOTE: DATA WORK.APR2022
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.APR2022 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+149
+150        data MAY2022;
+151          length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+152          informat started_at e8601dt19.;
+153          format started_at datetime20.;
+154          input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+155          datalines;
+163        ;
+164        run;
+NOTE: DATA WORK.MAY2022
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.MAY2022 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+165
+166        data JUN2022;
+167          length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+168          informat started_at e8601dt19.;
+169          format started_at datetime20.;
+170          input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+171          datalines;
+179        ;
+180        run;
+NOTE: DATA WORK.JUN2022
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.JUN2022 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+181
+182        data JUL2022;
+183          length ride_id $8 rideable_type $12 started_at 8 start_station_name $24 member_casual $6;
+184          informat started_at e8601dt19.;
+185          format started_at datetime20.;
+186          input ride_id $ rideable_type $ started_at start_station_name & $24. member_casual $;
+187          datalines;
+195        ;
+196        run;
+NOTE: DATA WORK.JUL2022
+
+NOTE: Processing inline DATALINES (7 lines)
+
+NOTE: The data set WORK.JUL2022 has 7 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+197
+198        data Combined;
+199           set AUG2021 SEP2021 OCT2021 NOV2021 DEC2021 JAN2022 FEB2022 MAR2022 APR2022 MAY2022 JUN2022 JUL2022;
+200           started_at_date=datepart(started_at);
+201           format started_at_date mmddyy10.
+202        run;
+NOTE: DATA WORK.COMBINED
+
+NOTE: Variable run is uninitialized.
+
+NOTE: There were 7 observations read from the data set WORK.AUG2021.
+NOTE: There were 7 observations read from the data set WORK.SEP2021.
+NOTE: There were 7 observations read from the data set WORK.OCT2021.
+NOTE: There were 7 observations read from the data set WORK.NOV2021.
+NOTE: There were 7 observations read from the data set WORK.DEC2021.
+NOTE: There were 7 observations read from the data set WORK.JAN2022.
+NOTE: There were 7 observations read from the data set WORK.FEB2022.
+NOTE: There were 7 observations read from the data set WORK.MAR2022.
+NOTE: There were 7 observations read from the data set WORK.APR2022.
+NOTE: There were 7 observations read from the data set WORK.MAY2022.
+NOTE: There were 7 observations read from the data set WORK.JUN2022.
+NOTE: There were 7 observations read from the data set WORK.JUL2022.
+NOTE: The data set WORK.COMBINED has 84 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.03 seconds
+  cpu   0.03 seconds
+203
+204        proc print data=Combined (obs=5);
+205        run;
+NOTE: PROC PRINT data=WORK.COMBINED
+
+
+NOTE: There were 5 observations read from the data set WORK.COMBINED.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+206
+207        proc contents data=Combined;
+208        run;
+NOTE: PROC CONTENTS data=WORK.COMBINED
+
+209
+210        proc freq data=Combined;
+211        	table member_casual start_station_name;
+212        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+213
+214        proc sql;
+215           create table
+216                  StartAgg as
+217              select started_at_date,
+218                count(*) as N
+219            from Combined
+220            group by started_at_date;
+221        quit;
+NOTE: PROC SQL 
+
+NOTE: Table WORK.STARTAGG created, with 48 rows and 2 columns.
+NOTE: PROC SQL statement used.
+222
+223        data StartAgg;
+224        	set StartAgg;
+225        run;
+NOTE: DATA WORK.STARTAGG
+
+
+NOTE: There were 48 observations read from the data set WORK.STARTAGG.
+NOTE: The data set WORK.STARTAGG has 48 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+226
+227        proc reg data=StartAgg;
+228        	model N = started_at_date;
+229        run;
+NOTE: PROC REG data=WORK.STARTAGG
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: ./ods_output/reg_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot.svg

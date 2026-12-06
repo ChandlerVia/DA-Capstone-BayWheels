@@ -1,0 +1,44 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Stand-in for BayWheels-Stations-clustered.csv (station, k-means cluster, trips, avg daily use). */
+5          data BayWheelsStations;
+6            input station_id $ cluster freq AvgDailyUse;
+7            datalines;
+32         ;
+33         run;
+NOTE: DATA WORK.BAYWHEELSSTATIONS
+
+NOTE: Processing inline DATALINES (24 lines)
+
+NOTE: The data set WORK.BAYWHEELSSTATIONS has 24 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+34
+35         proc anova data=BayWheelsStations;
+36         	title ANOVA Test for Frequency by Cluster group;
+37         	class cluster;
+38         	model freq = cluster;
+39         	means cluster /hovtest;
+40         run;
+41
+42         proc univariate data=BayWheelsStations normal plot;
+NOTE: PROC ANOVA data=WORK.BAYWHEELSSTATIONS
+
+43         	var AvgDailyUse;
+44         run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_plots_avgdailyuse.svg
+45
+46         proc anova data=BayWheelsStations;
+47         	title ANOVA Test for Frequency by Cluster group;
+48         	class cluster;
+49         	model AvgDailyUse = cluster;
+50         	means cluster /hovtest;
+51         run;
+NOTE: PROC ANOVA data=WORK.BAYWHEELSSTATIONS
+
+NOTE: ODS plot written: ./ods_output/anova_boxplot.svg
+NOTE: ODS plot written: ./ods_output/anova_diagnostics.svg

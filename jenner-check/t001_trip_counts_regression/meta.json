@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_trip_counts_regression",
+  "source_file": "Data Load & Prelim.sas",
+  "source_blob_sha": "5554ea75d70f75a6244115729e37ecde3645bfd5",
+  "source_commit": "c14d1c7c882beecb8168c8b31b4e949d66701dfb",
+  "notes": "Monthly trip imports replaced by inline rows with the same columns; Combined, FREQ, SQL daily counts and REG are the author's code unchanged."
+}
